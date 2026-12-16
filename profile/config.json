@@ -1,0 +1,98 @@
+{
+  "username": "dhivagar2008",
+  "headerName": "DHIVAGAR",
+  "role": "B.Tech IT Student · Aspiring Software Developer",
+  "location": "Chennai, India",
+  "avatarPath": "profile/avatar.jpg",
+  "avatarCrop": {
+    "left": 0.25,
+    "top": 0.03,
+    "width": 0.50,
+    "height": 0.50
+  },
+  "about": [
+    {
+      "message": "feat(edu): B.Tech IT (II Year) @ RMK Engineering College — CGPA 9.042",
+      "date": "2025–2029",
+      "head": true
+    },
+    {
+      "message": "focus(ai): Software Development, AI/ML, Computer Vision & Web Tech",
+      "date": "2026"
+    },
+    {
+      "message": "build(ship): SatQuery AI & ReadPlay AI for dyslexic learners",
+      "date": "2026"
+    },
+    {
+      "message": "award(ack): ISTE Best Student Award '26 Nominee · SIH26 & IBM Datathon",
+      "date": "2026"
+    }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "java" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Git", "icon": "git" },
+    { "name": "VS Code", "icon": "vscode" }
+  ],
+  "projects": [
+    {
+      "name": "SatQuery AI",
+      "url": "https://github.com/dhivagar2008/satquery-ai",
+      "description": "Interactive vision-language assistant for remote sensing analysis (ISRO SIH26).",
+      "language": "Python",
+      "tags": ["ISRO SIH26", "Vision-AI", "Python"]
+    },
+    {
+      "name": "ReadPlay AI",
+      "url": "https://github.com/dhivagar2008/READPLAY-AI",
+      "description": "Reading companion for dyslexic kids with read-aloud tools, games & AI tutor.",
+      "language": "JavaScript",
+      "tags": ["Dyslexia", "EdTech", "AI Tutor"]
+    },
+    {
+      "name": "CodTech Java",
+      "url": "https://github.com/dhivagar2008/CODTECH--JAVA-PROGRAMMING",
+      "description": "Core Java programming tasks and object-oriented problem solving.",
+      "language": "Java",
+      "tags": ["Java", "OOP", "CodTech"]
+    },
+    {
+      "name": "Marcus Assistant",
+      "url": "https://github.com/dhivagar2008?tab=repositories",
+      "description": "Local desktop AI automation agent powered by LangGraph.",
+      "language": "Python",
+      "tags": ["LangGraph", "Agents", "Desktop"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@dhivagar2008",
+      "url": "https://github.com/dhivagar2008",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "dhivagar-r",
+      "url": "https://linkedin.com/in/dhivagar-r-04966244a",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "dhivagar01608@gmail.com",
+      "url": "mailto:dhivagar01608@gmail.com",
+      "icon": "gmail"
+    },
+    {
+      "label": "Projects",
+      "handle": "All Repositories",
+      "url": "https://github.com/dhivagar2008?tab=repositories",
+      "icon": "code"
+    }
+  ]
+}
