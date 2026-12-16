@@ -56,7 +56,7 @@
     
     
       <rect x="42" y="236" width="76" height="13" rx="3" fill="#5A0D12" class="drop" style="animation-delay:0.00s"/><rect x="42" y="218" width="76" height="13" rx="3" fill="#5A0D12" class="drop" style="animation-delay:0.06s"/><rect x="42" y="200" width="76" height="13" rx="3" fill="#5A0D12" class="drop" style="animation-delay:0.12s"/><rect x="42" y="182" width="76" height="13" rx="3" fill="#9A1218" class="drop" style="animation-delay:0.18s"/><rect x="42" y="164" width="76" height="13" rx="3" fill="#9A1218" class="drop" style="animation-delay:0.24s"/>
-      <text x="80" y="138" text-anchor="middle" fill="#FBF3EC" font-size="16" font-weight="700" class="sq" style="animation-delay:0.30s">30</text>
+      <text x="80" y="138" text-anchor="middle" fill="#FBF3EC" font-size="16" font-weight="700" class="sq" style="animation-delay:0.30s">31</text>
       <text x="80" y="276" text-anchor="middle" fill="#A98F8B" font-size="12.5" font-weight="400">Commits</text>
     
       <rect x="154" y="236" width="76" height="13" rx="3" fill="#5A0D12" class="drop" style="animation-delay:0.14s"/>
